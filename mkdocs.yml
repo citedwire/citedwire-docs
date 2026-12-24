@@ -1,0 +1,7 @@
+site_name: CitedWire
+site_url: https://citedwire.readthedocs.io/
+site_description: How editorial backlinks and AI search citations work
+theme:
+  name: mkdocs
+nav:
+  - Home: index.md
